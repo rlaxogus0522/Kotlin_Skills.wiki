@@ -1,9 +1,9 @@
 
-![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyC8s1HG7OT0ZpC1A_EkIUoOebdE1t75ssBA&usqp=CAU)
+<img src="https://images.velog.io/images/haero_kim/post/212f9167-e32d-41f1-be80-0e6bc12c6cf8/general.png" width="400" height="200"/>
 
-Welcome to the Design_Patterns wiki! 
 
 | 목록 |  
-ㄴ [Singleton](https://github.com/rlaxogus0522/Design_Patterns/wiki/%5BPattern%5D-Singleton)  
-ㄴ [Decorator](https://github.com/rlaxogus0522/Design_Patterns/wiki/%5BPattern%5D-Decorator)  
-ㄴ [Observer](https://github.com/rlaxogus0522/Design_Patterns/wiki/%5BPattern%5D-Observer)
+ㄴ [Google Admob](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/앱에%C2%A0광고를-적용!-(광고-매체사별-비교))   
+ㄴ [R8 & Decompile](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/R8-난독화-적용하기-&-apk-디컴파일)
+
+
