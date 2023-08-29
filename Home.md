@@ -1,6 +1,7 @@
 
 <img src="https://images.velog.io/images/haero_kim/post/212f9167-e32d-41f1-be80-0e6bc12c6cf8/general.png" width="400" height="200"/>
 
+Welcome to the Kotlin_Skills wiki!      
 
 | 목록 |  
 ㄴ [Google Admob](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/앱에%C2%A0광고를-적용!-(광고-매체사별-비교))   
