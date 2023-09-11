@@ -8,5 +8,5 @@ Welcome to the Kotlin_Skills wiki!
 ㄴ [R8 & Decompile](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/R8-난독화-적용하기-&-apk-디컴파일)  
 ㄴ [Dagger2](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/%5BDagger2%5D-간단한-예제로-보는-Dagger2-적용하기!)  
 ㄴ [BaseLine Profile](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/%5BBaseLine-Profile%5D-App-성능-개선)   
-ㄴ [Flavors](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/%5BFlavors%5D-무료앱,-유료앱-2가지-버전-만들기)
+ㄴ [Flavors](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/%5BFlavors%5D-무료앱,-유료앱-2가지-버전-만들기)   
 ㄴ [Kotlin DSL](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/Gradle-Kotlin-DSL--적용)
