@@ -12,4 +12,4 @@ Welcome to the Kotlin_Skills wiki!
 ㄴ [Kotlin DSL](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/Gradle-Kotlin-DSL--적용)   
 ㄴ [UnitTest](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/Kotest-장-단점,-스타일)   
 ㄴ [Kotest MockWebServer](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/Kotest-MockWebServer)   
-ㄴ [SDK33](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/target-SDK-33에-따른-APP-수정-특이사항-기록)   
+ㄴ [target SDK33 변경 진행 간 특이사항 기록](https://github.com/rlaxogus0522/Kotlin_Skills/wiki/target-SDK-33에-따른-APP-수정-특이사항-기록)   
